@@ -1041,6 +1041,10 @@
     color: #191433;
   }
 
+  .text-white {
+    color: #fff;
+  }
+
   .text-green-400 {
     color: var(--color-green-400);
   }

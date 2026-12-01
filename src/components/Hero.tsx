@@ -25,10 +25,8 @@ export function Hero() {
             <h2 className="text-xl md:text-2xl text-[#8E32BC] mb-6">
               Desarrolladora Web Full Stack
             </h2>
-            <p className="text-lg text-[#9BA8F5] max-w-2xl mx-auto leading-relaxed">
-              Desarrollador Full-Stack con 4 años de trayectoria. 
-              Especialización profunda en tecnologías Front-End (Angular, React, TypeScript),
-               complementada con habilidades robustas en Back-End (Django, Node.js y PHP).
+            <p className="text-lg text-[#9BA8F5] max-w-6xl mx-auto leading-relaxed">
+              Desarrolladora Full-Stack con +5 años de experiencia construyendo productos digitales de extremo a extremo, con fuerte énfasis en Back-End, arquitectura de APIs y sistemas en tiempo real. Trabajo con Node.js, NestJS, Python (Django), PHP (Laravel), PostgreSQL, MySQL y MongoDB, contenedorización con Docker y nube en AWS, respaldados por dominio sólido en Front-End (Angular, React, TypeScript) y móvil con Flutter.
             </p>
           </div>
 

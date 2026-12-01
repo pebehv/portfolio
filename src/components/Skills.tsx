@@ -1,46 +1,60 @@
 export function Skills() {
   const skillCategories = [
     {
-      title: "Front-End",
+      title: "Front-End, UI & Apps",
       skills: [
-        { name: "Angular", level: 95, icon: "🅰️" },
-        { name: "React", level: 90, icon: "⚛️" },
-        { name: "TypeScript", level: 88, icon: "📘" },
-        { name: "JavaScript", level: 92, icon: "🟨" },
-        { name: "HTML/CSS", level: 95, icon: "🎨" },
-        { name: "Tailwind CSS", level: 80, icon: "💨" }
+        { name: "Angular", icon: "🅰️" },
+        { name: "React", icon: "⚛️" },
+        { name: "TypeScript", icon: "📘" },
+        { name: "JavaScript", icon: "🟨" },
+        { name: "HTML5 / SCSS", icon: "🎨" },
+        { name: "Tailwind CSS", icon: "💨" },
+        { name: "PrimeNG", icon: "🧩" },
+        { name: "Next.js", icon: "▲" },
+        { name: "Flutter", icon: "📱" },
+        { name: "Electron", icon: "🖥️" }
       ]
     },
     {
-      title: "Back-End",
+      title: "Back-End & Tiempo Real",
       skills: [
-        { name: "Django", level: 75, icon: "🐍" },
-        { name: "Node.js", level: 80, icon: "🟢" },
-        { name: "Express.js", level: 75, icon: "🚀" },
-        { name: "Python", level: 88, icon: "🐍" },
-        { name: "REST APIs", level: 90, icon: "🔗" },
-        { name: "PHP", level: 65, icon: "📊" }
+        { name: "Node.js", icon: "🟢" },
+        { name: "NestJS", icon: "🛡️" },
+        { name: "Express.js", icon: "🚀" },
+        { name: "Python", icon: "🐍" },
+        { name: "Django", icon: "🐍" },
+        { name: "Laravel", icon: "🔴" },
+        { name: "PHP", icon: "📊" },
+        { name: "REST APIs", icon: "🔗" },
+        { name: "WebRTC", icon: "📹" },
+        { name: "Socket.IO", icon: "🔌" },
+        { name: "Microservicios", icon: "🧩" },
+        { name: "Kafka", icon: "⚡" }
       ]
     },
     {
       title: "Bases de Datos",
       skills: [
-        { name: "PostgreSQL", level: 85, icon: "🐘" },
-        { name: "MySQL", level: 80, icon: "🗃️" },
-        { name: "MongoDB", level: 78, icon: "🍃" },
-        { name: "SQL", level: 90, icon: "📋" },
-        { name: "Sqlite", level: 80, icon: "🗄️"  }
+        { name: "PostgreSQL", icon: "🐘" },
+        { name: "MySQL", icon: "🗃️" },
+        { name: "MongoDB", icon: "🍃" },
+        { name: "SQL", icon: "📋" },
+        { name: "SQLite", icon: "🗄️" },
+        { name: "DBeaver", icon: "🦫" }
       ]
     },
     {
-      title: "Herramientas",
+      title: "Cloud, DevOps & Herramientas",
       skills: [
-        { name: "Git", level: 92, icon: "📝" },
-        { name: "GitHub/Bitbucket", level: 70, icon: "☁️" },
-        { name: "Docker", level: 60, icon: "🐳" },
-        { name: "Figma", level: 85, icon: "🎨" },
-        { name: "PGAdmin", level: 70, icon: "📦" },
-        /*{ name: "Jest", level: 82, icon: "🧪" }*/
+        { name: "AWS (EC2, S3)", icon: "☁️" },
+        { name: "Docker", icon: "🐳" },
+        { name: "Git", icon: "🌱" },
+        { name: "GitHub / Bitbucket", icon: "🗂️" },
+        { name: "Linux", icon: "🐧" },
+        { name: "Figma", icon: "🎨" },
+        { name: "Firebase", icon: "🔥" },
+        { name: "Postman", icon: "📬" },
+        { name: "Laragon", icon: "🧰" },
       ]
     }
   ];
@@ -65,23 +79,20 @@ export function Skills() {
               <h3 className="text-xl text-[#6B7BF0] mb-6 text-center">
                 {category.title}
               </h3>
-              <div className="space-y-4">
+              <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill, skillIndex) => (
-                  <div key={skillIndex} className="space-y-2">
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center space-x-3">
-                        <span className="text-lg">{skill.icon}</span>
-                        <span className="text-[#9BA8F5]">{skill.name}</span>
-                      </div>
-                      <span className="text-[#6B7BF0] text-sm">{skill.level}%</span>
-                    </div>
-                    <div className="w-full bg-[#191433] rounded-full h-2">
-                      <div
-                        className="bg-gradient-to-r from-[#6B7BF0] to-[#9BA8F5] h-2 rounded-full transition-all duration-1000 ease-out"
-                        style={{ width: `${skill.level}%` }}
-                      ></div>
-                    </div>
-                  </div>
+                  <span
+                    key={skillIndex}
+                    className="inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm"
+                    style={{
+                      backgroundColor: "rgba(25, 20, 51, 0.65)",
+                      border: "1px solid rgba(107, 123, 240, 0.3)",
+                      color: "#D4D9FF"
+                    }}
+                  >
+                    <span aria-hidden="true">{skill.icon}</span>
+                    {skill.name}
+                  </span>
                 ))}
               </div>
             </div>
