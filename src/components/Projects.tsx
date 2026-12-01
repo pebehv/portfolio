@@ -16,7 +16,7 @@ export function Projects() {
       title: "Sistema de Control de Casos",
       description: "Aplicación de Escritorio Híbrida (Desktop App) construida como proyecto final de Patrones y Diseño de Frameworks, combinando Angular para el frontend y ElectronJS para la capa de escritorio.",
       image: "./assets/images/control-casos.png",
-      technologies: ["Angular", "TypeScript", "ElectronJS", "SQlite"],
+      technologies: ["Angular", "TypeScript", "ElectronJS", "SQLite"],
       liveUrl: null,
       githubUrl: "https://github.com/pebehv/SCI_PDyF",
       year: "2025"
@@ -33,7 +33,7 @@ export function Projects() {
 
     {
       title: "Prog_Paralelo_MPI",
-      description: "Proyecto práctico de la asigantura de Fundamentos de la Programación Paralela.",
+      description: "Proyecto práctico de la asignatura de Fundamentos de la Programación Paralela.",
       image: "./assets/images/paralela.png",
       technologies: ["C", "MPI", "OpenMP"],
       liveUrl: null,
@@ -161,6 +161,8 @@ export function Projects() {
                   )}
                   <a
                     href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex items-center space-x-2 px-6 py-3 bg-[#4B1782] hover:bg-[#8E32BC] text-[#9BA8F5] rounded-lg transition-colors duration-200"
                   >
                     <Github className="w-4 h-4" />
@@ -176,6 +178,8 @@ export function Projects() {
         <div className="text-center mt-16">
           <a
             href="https://github.com/pebehv?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center space-x-3 px-8 py-4 bg-gradient-to-r from-[#8E32BC] to-[#6B7BF0] text-[#191433] rounded-full hover:scale-105 transition-transform duration-200"
           >
             <Github className="w-5 h-5" />

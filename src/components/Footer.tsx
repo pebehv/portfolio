@@ -12,7 +12,7 @@ export function Footer() {
           {/* Left side - Copyright */}
           <div className="text-center md:text-left">
             <p className="text-[#9BA8F5] flex items-center space-x-2">
-              <span>© 2024 Pebelin Hernández.</span>
+              <span>© {new Date().getFullYear()} Pebelin Hernández.</span>
               <span>Hecho con</span>
               <Heart className="w-4 h-4 text-[#6B7BF0] fill-current" />
               <span>y mucho código</span>

@@ -16,7 +16,7 @@ export function Header() {
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <a href="#home" className="text-[#6B7BF0] hover:text-[#9BA8F5] transition-colors">
-            <h1 className="text-xl">Pebelin Hernández</h1>
+            <span className="text-xl">Pebelin Hernández</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -35,6 +35,9 @@ export function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label={isMenuOpen ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
             className="md:hidden text-[#9BA8F5] hover:text-[#6B7BF0]"
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -43,7 +46,7 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden mt-4 py-4 border-t border-[#4B1782]/20">
+          <div id="mobile-navigation" className="md:hidden mt-4 py-4 border-t border-[#4B1782]/20">
             <div className="flex flex-col space-y-4">
               {navItems.map((item) => (
                 <a

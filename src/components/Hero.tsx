@@ -10,7 +10,7 @@ export function Hero() {
           <div className="mb-8">
             <div className="relative w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-[#6B7BF0] shadow-2xl shadow-[#4B1782]/50">
               <ImageWithFallback
-                src="../assets/images/perfil.jpg"
+                src="/assets/images/perfil.jpg"
                 alt="Pebelin Hernández - Desarrolladora Full Stack"
                 className="w-full h-full object-cover"
               />
@@ -34,18 +34,25 @@ export function Hero() {
           <div className="flex justify-center space-x-6 mt-8">
             <a
               href="mailto:pebehv@gmail.com"
+              aria-label="Enviar correo a Pebelin Hernández"
               className="p-3 bg-[#4B1782] hover:bg-[#8E32BC] rounded-full transition-colors"
             >
               <Mail className="w-6 h-6 text-[#9BA8F5]" />
             </a>
             <a
               href="https://github.com/pebehv?tab=repositories"
+              aria-label="Perfil de Pebelin Hernández en GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 bg-[#4B1782] hover:bg-[#8E32BC] rounded-full transition-colors"
             >
               <Github className="w-6 h-6 text-[#9BA8F5]" />
             </a>
             <a
               href="https://www.linkedin.com/in/pebelin-hernandez-97105b198/"
+              aria-label="Perfil de Pebelin Hernández en LinkedIn"
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 bg-[#4B1782] hover:bg-[#8E32BC] rounded-full transition-colors"
             >
               <Linkedin className="w-6 h-6 text-[#9BA8F5]" />

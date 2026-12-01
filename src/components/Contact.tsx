@@ -114,6 +114,9 @@ export function Contact() {
                   <a
                     key={index}
                     href={social.href}
+                    aria-label={`Visitar perfil de ${social.label}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`p-3 bg-[#4B1782] ${social.color} rounded-lg transition-colors duration-200 text-[#9BA8F5]`}
                     title={social.label}
                   >
