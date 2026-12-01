@@ -4,15 +4,43 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 export function Projects() {
   const projects = [
     {
+      title: "CiensPay",
+      description: "Plataforma web de pasarela de pagos y simulación bancaria con botón de pago, portal de usuario y panel administrativo, desarrollada en React y Django y desplegada con Docker en AWS EC2.",
+      image: "./assets/images/cienspay.png",
+      technologies: ["React (Vite)", "Django (Python)", "SQLite", "Docker", "AWS (EC2)"],
+      liveUrl: "http://3.144.142.161/",
+      githubUrl: "https://github.com/eddgerig/CiensPay",
+      year: "2026"
+    },
+    {
       title: "Sistema de Control de Casos",
       description: "Aplicación de Escritorio Híbrida (Desktop App) construida como proyecto final de Patrones y Diseño de Frameworks, combinando Angular para el frontend y ElectronJS para la capa de escritorio.",
       image: "./assets/images/control-casos.png",
       technologies: ["Angular", "TypeScript", "ElectronJS", "SQlite"],
-      liveUrl: "https://example.com",
+      liveUrl: null,
       githubUrl: "https://github.com/pebehv/SCI_PDyF",
       year: "2025"
     },
     {
+      title: "FunATI",
+      description: "Red social web enfocada en la integración, comunicación y participación de la comunidad universitaria.",
+      image: "./assets/images/funati.png",
+      technologies: ["Django", "Python", "Apache"],
+      liveUrl: null,
+      githubUrl: "https://github.com/Daviddp96/RetirATI/tree/main",
+      year: "2025"
+    },
+
+    {
+      title: "Prog_Paralelo_MPI",
+      description: "Proyecto práctico de la asigantura de Fundamentos de la Programación Paralela.",
+      image: "./assets/images/paralela.png",
+      technologies: ["C", "MPI", "OpenMP"],
+      liveUrl: null,
+      githubUrl: "https://github.com/pebehv/Prog_Paralelo_MPI/blob/master/01-nbody.c",
+      year: "2025"
+    },
+   /* {
       title: "Project Management Dashboard",
       description: "Plataforma web para la visualización de datos que monitoriza métricas y el estatus de múltiples proyectos.",
       image: "./assets/images/dashboard.png",
@@ -20,7 +48,7 @@ export function Projects() {
       liveUrl: "https://dashboard-projec.netlify.app/",
       githubUrl: "https://github.com/pebehv/project-dashboard?tab=readme-ov-file",
       year: "2025"
-    },
+    },*/
     {
       title: "Mere-Bar",
       description: "Uno de los primeros proyectos web, desarrollado para aplicar y consolidar los conceptos básicos de diseño y maquetación.",
@@ -53,18 +81,9 @@ export function Projects() {
       description: "Proyecto práctico para la exploración y dominio de conceptos clave del Back-End.",
       image: "./assets/images/heroku.png",
       technologies: ["NodeJS", "Heroku", "MongoDB",  "Express"],
-      liveUrl: "https://github.com/pebehv/NodeJS_HerokUCurso/tree/master",
+      liveUrl: null,
       githubUrl: "https://github.com/pebehv/NodeJS_HerokUCurso/tree/master",
       year: "2022"
-    },
-    {
-      title: "Prog_Paralelo_MPI",
-      description: "Proyecto práctico de la asigantura de Fundamentos de la Programación Paralela.",
-      image: "./assets/images/paralela.png",
-      technologies: ["C", "MPI", "OpenMP"],
-      liveUrl: "https://github.com/pebehv/Prog_Paralelo_MPI/blob/master/01-nbody.c",
-      githubUrl: "https://github.com/pebehv/Prog_Paralelo_MPI/blob/master/01-nbody.c",
-      year: "2025"
     }
   ];
 
@@ -129,13 +148,17 @@ export function Projects() {
 
                 {/* Project Links */}
                 <div className="flex space-x-4">
-                  <a
-                    href={project.liveUrl}
-                    className="flex items-center space-x-2 px-6 py-3 bg-gradient-to-r from-[#6B7BF0] to-[#9BA8F5] text-[#191433] rounded-lg hover:scale-105 transition-transform duration-200"
-                  >
-                    <ExternalLink className="w-4 h-4" />
-                    <span>Ver Proyecto</span>
-                  </a>
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center space-x-2 px-6 py-3 bg-gradient-to-r from-[#6B7BF0] to-[#9BA8F5] text-[#191433] rounded-lg hover:scale-105 transition-transform duration-200"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      <span>Ver Proyecto</span>
+                    </a>
+                  )}
                   <a
                     href={project.githubUrl}
                     className="flex items-center space-x-2 px-6 py-3 bg-[#4B1782] hover:bg-[#8E32BC] text-[#9BA8F5] rounded-lg transition-colors duration-200"
